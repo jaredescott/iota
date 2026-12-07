@@ -55,7 +55,7 @@
 
   /* Active section spy */
   var navLinks = document.querySelectorAll("[data-nav]");
-  var sectionIds = ["system", "markets", "how", "interest"];
+  var sectionIds = ["system", "how", "markets", "interest"];
   var sections = sectionIds
     .map(function (id) {
       return document.getElementById(id);

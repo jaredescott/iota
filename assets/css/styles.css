@@ -582,14 +582,6 @@ ol {
   border-bottom: 1px solid var(--line-dark);
 }
 
-.use-cases li.use-case-featured {
-  grid-column: 1 / -1;
-  flex-direction: row;
-  align-items: center;
-  gap: 1.5rem;
-  padding: 1.25rem 0 1.35rem;
-}
-
 .use-thumb {
   width: 100%;
   aspect-ratio: 4 / 3;
@@ -598,19 +590,13 @@ ol {
   background: var(--bg-dark-elevated);
 }
 
-.use-case-featured .use-thumb {
-  width: min(50%, 380px);
-  flex-shrink: 0;
-  aspect-ratio: 4 / 3;
-}
-
 .use-text {
   display: flex;
   flex-direction: column;
   gap: 0.35rem;
 }
 
-.use-cases li:not(:nth-child(3n + 1)):not(.use-case-featured) {
+.use-cases li:not(:nth-child(3n + 1)) {
   padding-left: 1.25rem;
   border-left: 1px solid var(--line-dark);
 }
@@ -636,22 +622,12 @@ ol {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .use-cases li.use-case-featured {
-    grid-column: 1 / -1;
-    flex-direction: column;
-    align-items: stretch;
-  }
-
-  .use-case-featured .use-thumb {
-    width: 100%;
-  }
-
-  .use-cases li:not(.use-case-featured) {
+  .use-cases li {
     border-left: none !important;
     padding-left: 0 !important;
   }
 
-  .use-cases li:not(.use-case-featured):nth-child(even) {
+  .use-cases li:nth-child(even) {
     padding-left: 1.25rem !important;
     border-left: 1px solid var(--line-dark) !important;
   }
@@ -662,75 +638,14 @@ ol {
     grid-template-columns: 1fr;
   }
 
-  .use-cases li:not(.use-case-featured):nth-child(even) {
+  .use-cases li:nth-child(even) {
     padding-left: 0 !important;
     border-left: none !important;
   }
 }
 
-/* Workflow */
-.workflow {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 1.5rem;
-  margin-bottom: 3rem;
-}
-
-.workflow li {
-  position: relative;
-  padding-top: 0.25rem;
-}
-
-.workflow li:not(:last-child)::after {
-  content: "";
-  position: absolute;
-  top: 1.1rem;
-  left: calc(100% - 0.5rem);
-  width: 1.5rem;
-  height: 1px;
-  background: var(--line);
-}
-
-.step-num {
-  display: block;
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.12em;
-  color: var(--accent);
-  margin-bottom: 0.6rem;
-}
-
-.workflow h3 {
-  font-family: var(--font-display);
-  font-size: 1.1rem;
-  font-weight: 600;
-  letter-spacing: -0.02em;
-  margin-bottom: 0.4rem;
-}
-
-.workflow p {
-  font-size: 0.9rem;
-  color: var(--text-muted);
-}
-
-@media (max-width: 800px) {
-  .workflow {
-    grid-template-columns: 1fr 1fr;
-  }
-
-  .workflow li:not(:last-child)::after {
-    display: none;
-  }
-}
-
-@media (max-width: 480px) {
-  .workflow {
-    grid-template-columns: 1fr;
-  }
-}
-
 .pipeline-figure {
-  margin-top: 2rem;
+  margin-top: 0.5rem;
 }
 
 .pipeline-figure img {
