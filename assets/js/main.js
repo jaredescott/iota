@@ -3,14 +3,27 @@
 
   var FORMSPREE_ID = "xyezgapn";
 
-  /* Header scroll state */
+  /* Header scroll + dark-band state */
   var header = document.querySelector(".site-header");
-  function onScroll() {
+  var darkBands = Array.prototype.slice.call(
+    document.querySelectorAll(".section-dark, .site-footer")
+  );
+
+  function updateHeaderTheme() {
     if (!header) return;
     header.classList.toggle("is-scrolled", window.scrollY > 24);
+
+    var headerBottom = header.getBoundingClientRect().bottom;
+    var overDark = darkBands.some(function (band) {
+      var rect = band.getBoundingClientRect();
+      return rect.top < headerBottom && rect.bottom > 0;
+    });
+    header.classList.toggle("is-over-dark", overDark);
   }
-  window.addEventListener("scroll", onScroll, { passive: true });
-  onScroll();
+
+  window.addEventListener("scroll", updateHeaderTheme, { passive: true });
+  window.addEventListener("resize", updateHeaderTheme);
+  updateHeaderTheme();
 
   /* Mobile nav */
   var navToggle = document.querySelector(".nav-toggle");
