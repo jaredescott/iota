@@ -276,7 +276,8 @@ ol {
   min-height: 85vh;
   min-height: 85svh;
   display: grid;
-  grid-template-columns: minmax(20rem, 34rem) minmax(0, 1fr);
+  /* White copy ~φ share; media the remainder (~61.8% / 38.2%) */
+  grid-template-columns: 1.618fr 1fr;
   align-items: stretch;
   overflow: hidden;
   background: var(--bg-surface);
@@ -350,8 +351,6 @@ ol {
   height: 100%;
   object-fit: cover;
   object-position: center 45%;
-  transform: scale(1.03);
-  animation: hero-drift 20s ease-in-out infinite alternate;
 }
 
 .hero-veil {
@@ -362,12 +361,6 @@ ol {
   to {
     opacity: 1;
     transform: translateY(0);
-  }
-}
-
-@keyframes hero-drift {
-  to {
-    transform: scale(1.07) translate(-1%, 1%);
   }
 }
 
@@ -399,10 +392,6 @@ ol {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .hero-img {
-    animation: none;
-  }
-
   .hero-content {
     animation: none;
     opacity: 1;
