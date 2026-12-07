@@ -547,17 +547,6 @@ ol {
   border-bottom-color: var(--accent);
 }
 
-.problem-refs {
-  font-size: 0.78rem;
-  line-height: 1.5;
-  color: var(--text-muted);
-  max-width: 52rem;
-}
-
-.problem-refs cite {
-  font-style: italic;
-}
-
 @media (max-width: 700px) {
   .problem-stats {
     grid-template-columns: 1fr;
@@ -929,10 +918,14 @@ ol {
   margin-top: 0.9rem;
   font-size: 0.72rem;
   color: #7e8794;
-  max-width: 42rem;
+  max-width: 48rem;
   margin-left: auto;
   margin-right: auto;
   line-height: 1.5;
+}
+
+.footer-credits cite {
+  font-style: italic;
 }
 
 .footer-credits a {
