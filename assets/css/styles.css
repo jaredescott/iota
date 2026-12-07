@@ -276,8 +276,8 @@ ol {
   min-height: 85vh;
   min-height: 85svh;
   display: grid;
-  /* Image takes the φ share; white copy the remainder (~38.2% / 61.8%) */
-  grid-template-columns: 1fr 1.618fr;
+  /* Copy ⅓ · image ⅔ */
+  grid-template-columns: 1fr 2fr;
   align-items: stretch;
   overflow: hidden;
   background: var(--bg-surface);
