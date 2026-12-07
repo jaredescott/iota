@@ -747,10 +747,56 @@ ol {
 }
 
 /* Interest form */
-.interest {
+.interest.section-dark {
   background:
-    radial-gradient(ellipse 50% 40% at 50% 0%, rgba(47, 111, 237, 0.08), transparent 60%),
-    var(--bg-surface);
+    radial-gradient(ellipse 50% 40% at 50% 0%, rgba(47, 111, 237, 0.14), transparent 60%),
+    var(--bg-dark);
+}
+
+.interest.section-dark .field label,
+.interest.section-dark .field legend {
+  color: rgba(238, 241, 246, 0.88);
+}
+
+.interest.section-dark .optional {
+  color: var(--text-on-dark-muted);
+}
+
+.interest.section-dark .field input,
+.interest.section-dark .field textarea {
+  color: var(--text-on-dark);
+  background: var(--bg-dark-elevated);
+  border-color: var(--line-dark);
+}
+
+.interest.section-dark .field input::placeholder,
+.interest.section-dark .field textarea::placeholder {
+  color: var(--text-on-dark-muted);
+  opacity: 0.9;
+}
+
+.interest.section-dark .check {
+  color: rgba(238, 241, 246, 0.82);
+}
+
+.interest.section-dark .checks-intent {
+  border-top-color: var(--line-dark);
+}
+
+.interest.section-dark .form-status {
+  color: var(--text-on-dark-muted);
+}
+
+.interest.section-dark .form-status.is-success {
+  color: #7eb0ff;
+}
+
+.interest.section-dark .form-status.is-error {
+  color: #e89588;
+}
+
+.interest.section-dark .form-status.is-setup {
+  color: #6b9bff;
 }
 
 .interest-form {

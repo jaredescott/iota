@@ -28,7 +28,7 @@
   </style>
 
   <g transform="translate(16 24)">
-    <rect class="frame" x="0" y="0" width="200" height="148" rx="0"/>
+    <rect class="frame" x="0" y="0" width="200" height="168" rx="0"/>
     <text class="step" x="16" y="22">01 · LOAD</text>
     <circle cx="100" cy="82" r="46" fill="url(#dish-fill)" stroke="rgba(18,21,26,.18)"/>
     <circle cx="72" cy="70" r="3.2" class="colony"/>
@@ -37,14 +37,14 @@
     <circle cx="126" cy="86" r="2.8" class="colony"/>
     <circle cx="94" cy="92" r="3.5" class="colony"/>
     <circle cx="118" cy="98" r="2.2" class="colony"/>
-    <text class="label" x="16" y="134">Load &amp; focus</text>
-    <text class="caption" x="16" y="150">Place dish or tray</text>
+    <text class="label" x="16" y="128">Load &amp; focus</text>
+    <text class="caption" x="16" y="146">Place dish or tray</text>
   </g>
 
   <path class="arrow" d="M228 96 H252"/>
 
   <g transform="translate(260 24)">
-    <rect class="frame" x="0" y="0" width="200" height="148" rx="0"/>
+    <rect class="frame" x="0" y="0" width="200" height="168" rx="0"/>
     <text class="step" x="16" y="22">02 · SCAN</text>
     <rect x="44" y="44" width="112" height="72" rx="0" fill="url(#scan-fill)" stroke="rgba(18,21,26,.14)"/>
     <path class="grid" d="M44 68 H156 M44 92 H156 M68 44 V116 M92 44 V116 M116 44 V116"/>
@@ -52,14 +52,14 @@
     <circle cx="60" cy="60" r="2.2" class="colony"/>
     <circle cx="104" cy="74" r="3" class="colony"/>
     <circle cx="132" cy="96" r="2.5" class="colony"/>
-    <text class="label" x="16" y="134">Scan the field</text>
-    <text class="caption" x="16" y="150">Tile &amp; stitch mosaic</text>
+    <text class="label" x="16" y="128">Scan the field</text>
+    <text class="caption" x="16" y="146">Tile &amp; stitch mosaic</text>
   </g>
 
   <path class="arrow" d="M472 96 H496"/>
 
   <g transform="translate(504 24)">
-    <rect class="frame" x="0" y="0" width="200" height="148" rx="0"/>
+    <rect class="frame" x="0" y="0" width="200" height="168" rx="0"/>
     <text class="step" x="16" y="22">03 · DETECT</text>
     <rect x="44" y="44" width="112" height="72" rx="0" fill="#f4f5f7" stroke="rgba(18,21,26,.14)"/>
     <circle cx="78" cy="72" r="14" fill="none" stroke="#2f6fed" stroke-width="1.6"/>
@@ -67,14 +67,14 @@
     <circle cx="122" cy="96" r="11" fill="none" stroke="#2f6fed" stroke-width="1.6"/>
     <circle cx="122" cy="96" r="2.6" class="colony-hit"/>
     <circle cx="98" cy="58" r="2.2" class="colony" opacity=".45"/>
-    <text class="label" x="16" y="134">Detect targets</text>
-    <text class="caption" x="16" y="150">Tune size &amp; contrast</text>
+    <text class="label" x="16" y="128">Detect targets</text>
+    <text class="caption" x="16" y="146">Tune size &amp; contrast</text>
   </g>
 
   <path class="arrow" d="M716 96 H740"/>
 
   <g transform="translate(748 24)">
-    <rect class="frame" x="0" y="0" width="196" height="148" rx="0"/>
+    <rect class="frame" x="0" y="0" width="196" height="168" rx="0"/>
     <text class="step" x="16" y="22">04 · COUNT</text>
     <rect x="36" y="48" width="124" height="64" rx="0" fill="#f4f5f7" stroke="rgba(47,111,237,.35)"/>
     <rect x="36" y="48" width="124" height="14" rx="0" fill="rgba(47,111,237,.18)"/>
@@ -82,7 +82,7 @@
     <rect class="row" x="42" y="80" width="72" height="6" rx="0"/>
     <rect class="row" x="42" y="92" width="96" height="6" rx="0"/>
     <text x="148" y="78" class="step" style="font-size:16px;fill:#2f6fed">47</text>
-    <text class="label" x="16" y="134">Count &amp; export</text>
-    <text class="caption" x="16" y="150">Totals, coords, images</text>
+    <text class="label" x="16" y="128">Count &amp; export</text>
+    <text class="caption" x="16" y="146">Totals, coords, images</text>
   </g>
 </svg>
