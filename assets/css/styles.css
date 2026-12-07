@@ -771,7 +771,6 @@ ol {
 
 /* Interest form */
 .interest.section-dark {
-  color-scheme: dark;
   background:
     radial-gradient(ellipse 55% 42% at 72% 0%, rgba(47, 111, 237, 0.2), transparent 58%),
     var(--bg-dark);
