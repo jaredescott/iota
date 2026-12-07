@@ -487,7 +487,7 @@ ol {
 
 .section-lede-wide {
   max-width: 52rem;
-  margin-bottom: 0;
+  margin-bottom: 1.75rem;
 }
 
 .section-dark {
@@ -506,6 +506,63 @@ ol {
 
 .problem {
   background: transparent;
+}
+
+.problem-stats {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.75rem 2rem;
+  margin: 0 0 1.25rem;
+  padding: 0;
+}
+
+.problem-stat-figure {
+  display: block;
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  color: var(--text);
+  margin-bottom: 0.4rem;
+}
+
+.problem-stat-label {
+  display: block;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  color: var(--text-muted);
+  margin-bottom: 0.45rem;
+}
+
+.problem-stat-source {
+  font-size: 0.8rem;
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+}
+
+.problem-stat-source:hover {
+  border-bottom-color: var(--accent);
+}
+
+.problem-refs {
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: var(--text-muted);
+  max-width: 52rem;
+}
+
+.problem-refs cite {
+  font-style: italic;
+}
+
+@media (max-width: 700px) {
+  .problem-stats {
+    grid-template-columns: 1fr;
+    gap: 1.35rem;
+  }
 }
 
 /* System proof — full-width stack so GUI/diagram stay readable */
