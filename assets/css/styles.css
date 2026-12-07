@@ -586,8 +586,8 @@ ol {
   height: auto;
   object-fit: contain;
   object-position: center;
-  border: 1px solid var(--line);
-  background: var(--bg-dark);
+  border: 1px solid var(--line-dark);
+  background: var(--bg-dark-elevated);
   display: block;
 }
 
@@ -598,12 +598,13 @@ ol {
   font-weight: 600;
   letter-spacing: -0.02em;
   margin-bottom: 0.35rem;
+  color: var(--text-on-dark);
 }
 
 .system-proof-desc {
   display: block;
   font-size: 1.02rem;
-  color: var(--text-muted);
+  color: var(--text-on-dark-muted);
   line-height: 1.55;
   max-width: 48rem;
 }
