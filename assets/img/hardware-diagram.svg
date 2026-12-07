@@ -1,77 +1,104 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="hw-title hw-desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" role="img" aria-labelledby="hw-title hw-desc">
   <title id="hw-title">iota imaging hardware diagram</title>
-  <desc id="hw-desc">Abstract labeled diagram of a precision gantry imaging stage with camera toolhead and sample platform.</desc>
+  <desc id="hw-desc">Labeled diagram of a precision gantry imaging stage with camera toolhead and sample platform.</desc>
   <defs>
-    <linearGradient id="frameGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#2a3548"/>
-      <stop offset="100%" stop-color="#1a2434"/>
-    </linearGradient>
-    <linearGradient id="stageGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+    <linearGradient id="metal" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#3a465c"/>
-      <stop offset="100%" stop-color="#252f40"/>
+      <stop offset="100%" stop-color="#232b3a"/>
     </linearGradient>
-    <marker id="hw-arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
-      <path d="M0,0 L7,3.5 L0,7 Z" fill="#2f6fed"/>
+    <linearGradient id="stageFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4a566c"/>
+      <stop offset="100%" stop-color="#2a3344"/>
+    </linearGradient>
+    <marker id="hw-dot" markerWidth="6" markerHeight="6" refX="3" refY="3">
+      <circle cx="3" cy="3" r="2.5" fill="#2f6fed"/>
     </marker>
   </defs>
   <style>
     .bg { fill: #12151a; }
-    .frame { fill: url(#frameGrad); stroke: rgba(154,168,188,.35); stroke-width: 1.5; }
-    .rail { fill: #9aa8bc; opacity: .55; }
-    .motor { fill: #1a2230; stroke: rgba(154,168,188,.4); stroke-width: 1; }
-    .toolhead { fill: #2f6fed; }
-    .camera { fill: #0c1018; stroke: rgba(238,241,246,.35); stroke-width: 1; }
-    .lens { fill: #243044; stroke: rgba(154,168,188,.45); stroke-width: 1; }
-    .stage { fill: url(#stageGrad); stroke: rgba(154,168,188,.3); stroke-width: 1; }
-    .sample { fill: rgba(47,111,237,.28); stroke: rgba(47,111,237,.7); stroke-width: 1; }
-    .scan { fill: none; stroke: #2f6fed; stroke-width: 1.4; stroke-dasharray: 4 3; opacity: .85; }
-    .label { font: 600 12px "Space Grotesk", Sora, system-ui, sans-serif; fill: #eef1f6; }
-    .caption { font: 400 10px Sora, system-ui, sans-serif; fill: #9aa3b0; }
-    .callout { stroke: #2f6fed; stroke-width: 1.2; fill: none; marker-end: url(#hw-arrow); }
-    .eyebrow { font: 600 10px Sora, system-ui, sans-serif; fill: #6b9bff; letter-spacing: .1em; }
+    .panel { fill: #1a1f27; stroke: rgba(154,168,188,.14); stroke-width: 1; }
+    .frame { fill: url(#metal); stroke: rgba(154,168,188,.4); stroke-width: 1.25; }
+    .rail { fill: #a8b4c6; }
+    .motor { fill: #151a22; stroke: rgba(154,168,188,.45); stroke-width: 1; }
+    .carriage { fill: #2f6fed; }
+    .camera { fill: #0c1018; stroke: rgba(238,241,246,.4); stroke-width: 1; }
+    .barrel { fill: #1c2430; stroke: rgba(154,168,188,.45); stroke-width: 1; }
+    .lens-ring { fill: none; stroke: #6b9bff; stroke-width: 1.5; }
+    .lens-glass { fill: rgba(107,155,255,.18); }
+    .stage { fill: url(#stageFill); stroke: rgba(154,168,188,.35); stroke-width: 1; }
+    .sample { fill: rgba(47,111,237,.18); stroke: #2f6fed; stroke-width: 1.5; }
+    .scan { fill: none; stroke: #6b9bff; stroke-width: 1.25; stroke-dasharray: 5 4; opacity: .9; }
+    .leader { stroke: #2f6fed; stroke-width: 1.15; fill: none; }
+    .eyebrow { font: 600 11px Sora, system-ui, sans-serif; fill: #6b9bff; letter-spacing: .12em; }
+    .title { font: 600 20px "Space Grotesk", Sora, system-ui, sans-serif; fill: #eef1f6; }
+    .subtitle { font: 400 12px Sora, system-ui, sans-serif; fill: #9aa3b0; }
+    .label { font: 600 14px "Space Grotesk", Sora, system-ui, sans-serif; fill: #eef1f6; }
+    .caption { font: 400 12px Sora, system-ui, sans-serif; fill: #9aa3b0; }
+    .foot { font: 400 11px Sora, system-ui, sans-serif; fill: #7a8494; }
   </style>
 
-  <rect class="bg" x="0" y="0" width="720" height="420" rx="0"/>
-  <text class="eyebrow" x="28" y="32">HARDWARE PATH</text>
-  <text class="label" x="28" y="52" style="font-size:16px">Precision imaging stage</text>
-  <text class="caption" x="28" y="70">Gantry + camera toolhead + sample platform</text>
+  <rect class="bg" width="960" height="520"/>
 
-  <g transform="translate(140 95)">
-    <rect class="frame" x="0" y="20" width="18" height="220" rx="0"/>
-    <rect class="frame" x="340" y="20" width="18" height="220" rx="0"/>
-    <rect class="frame" x="0" y="20" width="358" height="16" rx="0"/>
-    <rect class="frame" x="-16" y="230" width="390" height="22" rx="0"/>
+  <text class="eyebrow" x="40" y="40">HARDWARE</text>
+  <text class="title" x="40" y="68">Precision imaging stage</text>
+  <text class="subtitle" x="40" y="90">Gantry · camera toolhead · sample platform</text>
 
-    <rect class="rail" x="24" y="48" width="310" height="6" rx="0"/>
-    <rect class="rail" x="168" y="54" width="6" height="140" rx="0"/>
+  <rect class="panel" x="40" y="118" width="500" height="340"/>
 
-    <rect class="motor" x="-8" y="36" width="28" height="28" rx="0"/>
-    <rect class="motor" x="338" y="36" width="28" height="28" rx="0"/>
-    <rect class="motor" x="154" y="188" width="28" height="28" rx="0"/>
+  <!--
+    Assembly width 360, centered in panel (40 + 250 = 290) → left = 110
+    Centerline of assembly: x = 180 (local)
+  -->
+  <g transform="translate(110 150)">
+    <!-- Posts: outer edges at 30 and 330, inner faces 52 and 308; mid = 180 -->
+    <rect class="frame" x="30" y="20" width="22" height="250"/>
+    <rect class="frame" x="308" y="20" width="22" height="250"/>
+    <rect class="frame" x="30" y="20" width="300" height="20"/>
+    <rect class="frame" x="8" y="270" width="344" height="26"/>
 
-    <g transform="translate(150 70)">
-      <rect class="toolhead" x="8" y="0" width="36" height="22" rx="0"/>
-      <rect class="camera" x="14" y="20" width="24" height="34" rx="0"/>
-      <ellipse class="lens" cx="26" cy="58" rx="10" ry="6"/>
-      <circle cx="26" cy="58" r="4" fill="#6b9bff" opacity=".7"/>
+    <!-- X rail: 62 → 298 (236 wide), center 180 -->
+    <rect class="rail" x="62" y="54" width="236" height="8"/>
+    <!-- Y rail: X rail down to carriage only (stops at toolhead) -->
+    <rect class="rail" x="176" y="62" width="8" height="16"/>
+
+    <!-- Motors: mirrored on top beam -->
+    <rect class="motor" x="18" y="40" width="34" height="34"/>
+    <rect class="motor" x="308" y="40" width="34" height="34"/>
+
+    <!--
+      Toolhead stack centered on x=180:
+      carriage 48 wide → x = 156
+      camera body 34 wide → x = 163
+      lens barrel 28 wide → x = 166
+    -->
+    <g transform="translate(0 78)">
+      <rect class="carriage" x="156" y="0" width="48" height="26"/>
+      <rect class="camera" x="163" y="26" width="34" height="40"/>
+      <!-- Mechanical lens barrel -->
+      <rect class="barrel" x="166" y="66" width="28" height="18"/>
+      <ellipse class="lens-glass" cx="180" cy="84" rx="10" ry="5"/>
+      <ellipse class="lens-ring" cx="180" cy="84" rx="10" ry="5"/>
+      <line x1="170" y1="84" x2="190" y2="84" stroke="rgba(154,168,188,.35)" stroke-width="1"/>
     </g>
 
-    <rect class="stage" x="90" y="150" width="176" height="56" rx="0"/>
-    <ellipse class="sample" cx="178" cy="178" rx="38" ry="18"/>
-    <path class="scan" d="M120 168 H236 M120 178 H236 M120 188 H236"/>
+    <!-- Stage centered on 180 -->
+    <rect class="stage" x="84" y="188" width="192" height="60"/>
+    <ellipse class="sample" cx="180" cy="218" rx="46" ry="20"/>
+    <path class="scan" d="M108 204 H252 M108 218 H252 M108 232 H252"/>
   </g>
 
-  <path class="callout" d="M470 130 L420 145"/>
-  <text class="label" x="478" y="126">Camera toolhead</text>
-  <text class="caption" x="478" y="142">High-res capture over the field</text>
+  <!-- Leaders -->
+  <path class="leader" d="M340 220 H560" marker-end="url(#hw-dot)"/>
+  <text class="label" x="580" y="214">Motion gantry</text>
+  <text class="caption" x="580" y="234">Repeatable XY scan paths</text>
 
-  <path class="callout" d="M470 200 L390 210"/>
-  <text class="label" x="478" y="196">Motion gantry</text>
-  <text class="caption" x="478" y="212">Repeatable XY scan paths</text>
+  <path class="leader" d="M320 268 H560" marker-end="url(#hw-dot)"/>
+  <text class="label" x="580" y="262">Camera toolhead</text>
+  <text class="caption" x="580" y="282">High-resolution capture over the field</text>
 
-  <path class="callout" d="M470 280 L360 290"/>
-  <text class="label" x="478" y="276">Sample stage</text>
-  <text class="caption" x="478" y="292">Slides, dishes, trays, fixtures</text>
+  <path class="leader" d="M302 368 H560" marker-end="url(#hw-dot)"/>
+  <text class="label" x="580" y="362">Sample stage</text>
+  <text class="caption" x="580" y="382">Slides, dishes, trays, fixtures</text>
 
-  <text class="caption" x="28" y="392">Open, configurable imaging hardware — assembly in progress</text>
+  <text class="foot" x="40" y="490">Modular imaging hardware</text>
 </svg>
