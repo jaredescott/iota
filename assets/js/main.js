@@ -12,6 +12,71 @@
   window.addEventListener("scroll", onScroll, { passive: true });
   onScroll();
 
+  /* Mobile nav */
+  var navToggle = document.querySelector(".nav-toggle");
+  var nav = document.getElementById("primary-nav");
+
+  function setNavOpen(open) {
+    if (!header || !navToggle) return;
+    header.classList.toggle("is-open", open);
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    navToggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+  }
+
+  if (navToggle) {
+    navToggle.addEventListener("click", function () {
+      setNavOpen(!header.classList.contains("is-open"));
+    });
+  }
+
+  if (nav) {
+    nav.addEventListener("click", function (event) {
+      var link = event.target.closest("a");
+      if (link) setNavOpen(false);
+    });
+  }
+
+  window.addEventListener("keydown", function (event) {
+    if (event.key === "Escape") setNavOpen(false);
+  });
+
+  /* Active section spy */
+  var navLinks = document.querySelectorAll("[data-nav]");
+  var sectionIds = ["system", "markets", "how", "background", "interest"];
+  var sections = sectionIds
+    .map(function (id) {
+      return document.getElementById(id);
+    })
+    .filter(Boolean);
+
+  function setActiveNav(id) {
+    navLinks.forEach(function (link) {
+      var href = link.getAttribute("href") || "";
+      link.classList.toggle("is-active", href === "#" + id);
+    });
+  }
+
+  if ("IntersectionObserver" in window && sections.length) {
+    var spy = new IntersectionObserver(
+      function (entries) {
+        var visible = entries
+          .filter(function (entry) {
+            return entry.isIntersecting;
+          })
+          .sort(function (a, b) {
+            return b.intersectionRatio - a.intersectionRatio;
+          });
+        if (visible[0] && visible[0].target.id) {
+          setActiveNav(visible[0].target.id);
+        }
+      },
+      { rootMargin: "-35% 0px -45% 0px", threshold: [0.1, 0.25, 0.5] }
+    );
+    sections.forEach(function (section) {
+      spy.observe(section);
+    });
+  }
+
   /* Scroll reveal */
   var reveals = document.querySelectorAll(".reveal");
   if ("IntersectionObserver" in window && reveals.length) {
